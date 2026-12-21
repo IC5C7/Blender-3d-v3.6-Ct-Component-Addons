@@ -1,5 +1,7 @@
 # CT Component Add-ons for Blender 3.6
 
+![Blender_3D-v3.6](docs/UI_Reference_Images/blender_3d-v3.6.png)
+
 A collection of 17 modular Blender add-ons for animation, armatures, collision utilities, image and material workflows, mesh editing, rigging, terrain processing, transforms, UV management, vertex groups, and viewport navigation. The collision component now includes the integrated Simple Collider Lite feature.
 
 > **Target version:** Blender 3.6.0  
