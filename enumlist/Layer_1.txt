@@ -1,0 +1,21 @@
+Residential Buildings||
+House|HOUS|단독 또는 단일 가족 주거용 주택
+Villa Residence|VILA|소형 고급 주택 또는 다세대 주택
+Apartment|APRT|고층 또는 중층의 공동주택
+Commercial Buildings||
+Commercial Building|COMB|상점, 사무실 등 상업 활동용 건물
+Mixed-use Buildings||
+Mixed-use Building|MXBD|주거, 상업, 업무가 결합된 건물
+Public and Social Infrastructure Facilities||
+Public Building|PUBB|공공 목적의 정부 또는 기관 건물
+Religious Building|RELB|다양한 종교 단체가 사용하는 공간
+Educational Facility|EDUF|학교, 교육기관 등 학습 목적의 시설
+Medical Facility|MEDF|병원, 클리닉 등 의료 서비스 제공 시설
+Industrial Buildings||
+Industrial Building|INDB|공장, 물류창고 등 산업시설
+Warehouse|WRHS|물품 및 자재 저장용 건물, 주로 물류·제조 관련
+Auxiliary Building|AUXB|본 건물에 부속된 보조 건물
+Other Buildings and Facilities||
+Greenhouse|GRHS|식물 재배를 위한 유리 또는 플라스틱 구조의 시설
+Other Facility|OTFC|분류 외 기타 구조물 (탑, 쉼터 등)
+Transportation Facility|TRNF|도로, 정류장, 철도 등 교통 관련 시설

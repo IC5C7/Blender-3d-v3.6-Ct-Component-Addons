@@ -1,0 +1,10 @@
+Transportation Facility||
+Pedestrian Safety Fence|PSFF|보행자 보호를 위한 펜스
+GuardRail|GDRL|차량 충돌 방지를 위한 도로 안전 장치
+Main Road Sign|MRDS|주도로 및 주요 도로에 대한 방향과 안내를 제공하는 표지판
+Traffic Signal|TRSG|도로에서 차량과 보행자의 흐름을 조절하는 신호 장치
+Street Light|STLT|도로 및 보행자 도로에서 야간에 안전을 제공하는 조명 장치
+Other Facility||
+Safety Sign|SFSN|도로 및 공공장소에서의 안전을 위한 표지
+Street Tree|STTR|도시 환경에서 공기 정화 및 미관을 위해 도로변에 식재된 나무
+Utility Pole|UTPL|전기, 통신 등을 위한 전선과 장비가 설치된 기둥
